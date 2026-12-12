@@ -1,0 +1,6757 @@
+{
+ "note": "SYNTHETIC seeded demo cases (reference date 2026-12-08).",
+ "cases": [
+  {
+   "id": "RU-BR-100",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-11-12",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 600,
+    "employedAny": false,
+    "events": {},
+    "receiving": [],
+    "id": "T01",
+    "barriers": [
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-12",
+      "verified": "2026-11-17",
+      "docs": "2026-11-29",
+      "applied": "2026-12-05",
+      "decided": "2027-02-01",
+      "paid": "2027-02-18"
+     },
+     "amountPaid": 100,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-11-12",
+      "verified": "2026-11-21"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-12-27",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t0",
+     "to": "social",
+     "from": "law",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-16",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-101",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-21",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 200,
+    "employedAny": false,
+    "elderly": true,
+    "healthInsured": false,
+    "events": {},
+    "receiving": [],
+    "id": "T02",
+    "barriers": [
+     "didNotKnow",
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-08-21",
+      "verified": "2026-08-31",
+      "docs": "2026-09-07",
+      "applied": "2026-09-12",
+      "decided": "2026-10-02"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-21",
+      "verified": "2026-08-27",
+      "docs": "2026-09-01",
+      "applied": "2026-09-05",
+      "decided": "2026-10-19",
+      "paid": "2026-11-20"
+     },
+     "amountPaid": 200,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-08-21",
+      "verified": "2026-08-31",
+      "docs": "2026-09-10",
+      "applied": "2026-09-14"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-10-05",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-102",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-09-28",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 1500,
+    "employedAny": true,
+    "disabled": true,
+    "careCount": 1,
+    "events": {},
+    "receiving": [],
+    "id": "T03",
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CARE",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-09-28",
+      "verified": "2026-10-05",
+      "docs": "2026-10-09",
+      "applied": "2026-10-13",
+      "decided": "2026-12-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-11-12",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-103",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-12",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 400,
+    "employedAny": false,
+    "events": {
+     "birth": true,
+     "jobLoss": true
+    },
+    "receiving": [
+     "BR-CA"
+    ],
+    "id": "T04",
+    "barriers": [
+     "complex",
+     "distrust",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-12",
+      "reviewed": "2026-10-18"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-10-12",
+      "verified": "2026-10-18"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-12",
+      "verified": "2026-10-18",
+      "docs": "2026-10-30",
+      "applied": "2026-11-04",
+      "decided": "2026-11-27",
+      "paid": "2026-12-16"
+     },
+     "amountPaid": 300,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-MAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-12",
+      "verified": "2026-10-19",
+      "docs": "2026-10-25",
+      "applied": "2026-10-27",
+      "decided": "2026-11-19",
+      "paid": "2026-12-05"
+     },
+     "amountPaid": 100,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-11-26",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-104",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-11-17",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 2000,
+    "employedAny": true,
+    "events": {},
+    "receiving": [],
+    "id": "T05",
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [],
+   "assigned": "social",
+   "deadline": "2027-01-01",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-105",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-08-10",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 2,
+    "income": 450,
+    "employedAny": false,
+    "events": {
+     "separation": true
+    },
+    "receiving": [],
+    "id": "T06",
+    "barriers": [
+     "didNotKnow",
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-10",
+      "verified": "2026-08-13",
+      "docs": "2026-08-20",
+      "applied": "2026-08-23",
+      "decided": "2026-09-27",
+      "paid": "2026-10-28"
+     },
+     "amountPaid": 80,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-10",
+      "verified": "2026-08-14",
+      "docs": "2026-08-23",
+      "applied": "2026-08-29",
+      "decided": "2026-10-24",
+      "paid": "2026-11-13"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-09-24",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-01-07"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-106",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-06-11",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 300,
+    "employedAny": false,
+    "careCount": 1,
+    "healthInsured": false,
+    "events": {
+     "illness": true
+    },
+    "receiving": [],
+    "id": "T07",
+    "barriers": [
+     "complex",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-11",
+      "verified": "2026-06-17",
+      "docs": "2026-06-20",
+      "applied": "2026-06-27",
+      "decided": "2026-08-08",
+      "paid": "2026-09-03"
+     },
+     "amountPaid": 160,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-11",
+      "verified": "2026-06-19",
+      "docs": "2026-06-30",
+      "applied": "2026-07-09",
+      "decided": "2026-07-31",
+      "paid": "2026-08-12"
+     },
+     "amountPaid": 110,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-11",
+      "verified": "2026-06-16",
+      "docs": "2026-06-21",
+      "applied": "2026-06-30",
+      "decided": "2026-07-26",
+      "paid": "2026-08-15"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-11",
+      "verified": "2026-06-19",
+      "docs": "2026-06-22",
+      "applied": "2026-06-25",
+      "decided": "2026-07-19",
+      "paid": "2026-08-01"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-11",
+      "verified": "2026-06-18",
+      "docs": "2026-06-21",
+      "applied": "2026-06-26",
+      "decided": "2026-07-17",
+      "paid": "2026-08-04"
+     },
+     "amountPaid": 250,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-07-26",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-107",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-10-17",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 3,
+    "income": 900,
+    "employedAny": true,
+    "events": {},
+    "receiving": [],
+    "id": "T08",
+    "barriers": [
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-17",
+      "verified": "2026-10-20",
+      "docs": "2026-10-29",
+      "applied": "2026-11-06",
+      "decided": "2026-12-02"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-17",
+      "reviewed": "2026-10-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-12-01",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-108",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-11-03",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 350,
+    "employedAny": false,
+    "healthInsured": false,
+    "events": {
+     "leavingCare": true
+    },
+    "receiving": [],
+    "id": "T09",
+    "barriers": [
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-11-03",
+      "verified": "2026-11-08",
+      "docs": "2026-11-18",
+      "applied": "2026-11-25",
+      "decided": "2026-12-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-03",
+      "verified": "2026-11-12",
+      "docs": "2026-11-19",
+      "applied": "2026-11-26",
+      "decided": "2027-01-13",
+      "paid": "2027-01-24"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-18",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-04-02"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-109",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-08-02",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 1,
+    "income": 380,
+    "employedAny": false,
+    "events": {
+     "birth": true
+    },
+    "receiving": [
+     "VA-SA",
+     "VA-CA"
+    ],
+    "id": "T10",
+    "barriers": [
+     "docCost",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-02",
+      "verified": "2026-08-08",
+      "docs": "2026-08-14",
+      "applied": "2026-08-18",
+      "decided": "2026-09-18",
+      "paid": "2026-10-07"
+     },
+     "amountPaid": 150,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-MAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-08-02",
+      "verified": "2026-08-07",
+      "docs": "2026-08-12",
+      "applied": "2026-08-16",
+      "decided": "2026-09-15"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Income above threshold after verification",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-09-16",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-12-30"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-110",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-11-18",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 550,
+    "employedAny": false,
+    "events": {
+     "jobLoss": true
+    },
+    "receiving": [],
+    "id": "T11",
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-11-18",
+      "verified": "2026-11-23",
+      "docs": "2026-12-01",
+      "applied": "2026-12-07",
+      "decided": "2027-01-06"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-11-18",
+      "verified": "2026-11-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-18",
+      "verified": "2026-11-21",
+      "docs": "2026-11-27",
+      "applied": "2026-12-04",
+      "decided": "2026-12-26",
+      "paid": "2027-01-24"
+     },
+     "amountPaid": 300,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2027-01-02",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t10",
+     "to": "econ",
+     "from": "social",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-12",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-111",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-20",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 450,
+    "employedAny": false,
+    "elderly": true,
+    "events": {
+     "death": true
+    },
+    "receiving": [],
+    "id": "T12",
+    "barriers": [
+     "didNotKnow",
+     "complex",
+     "docCost",
+     "prevRejected"
+    ]
+   },
+   "items": [],
+   "assigned": "econ",
+   "deadline": "2026-08-04",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t11",
+     "to": "law",
+     "from": "econ",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-06",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-112",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-05-27",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 0,
+    "income": 700,
+    "employedAny": true,
+    "careCount": 1,
+    "events": {},
+    "receiving": [],
+    "id": "T13",
+    "barriers": [
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-27",
+      "verified": "2026-05-31",
+      "docs": "2026-06-12",
+      "applied": "2026-06-14",
+      "decided": "2026-07-11",
+      "paid": "2026-08-09"
+     },
+     "amountPaid": 120,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-07-11",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-10-24"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-113",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-05-26",
+   "hh": {
+    "jur": "BR",
+    "adults": 3,
+    "children": 1,
+    "income": 800,
+    "employedAny": false,
+    "healthInsured": false,
+    "events": {},
+    "receiving": [],
+    "id": "T14",
+    "barriers": [
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-05-26",
+      "reviewed": "2026-06-03"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-26",
+      "verified": "2026-06-05",
+      "docs": "2026-06-15",
+      "applied": "2026-06-20",
+      "decided": "2026-08-17",
+      "paid": "2026-08-25"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-26",
+      "verified": "2026-06-05",
+      "docs": "2026-06-14",
+      "applied": "2026-06-22",
+      "decided": "2026-07-18",
+      "paid": "2026-07-28"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-07-10",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-114",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-22",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 1,
+    "income": 250,
+    "employedAny": false,
+    "events": {
+     "birth": true
+    },
+    "receiving": [
+     "BR-HEAT"
+    ],
+    "id": "T15",
+    "barriers": [
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-22",
+      "reviewed": "2026-07-01"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-22",
+      "reviewed": "2026-06-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-MAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-22",
+      "verified": "2026-06-25",
+      "docs": "2026-06-29",
+      "applied": "2026-07-06",
+      "decided": "2026-08-12",
+      "paid": "2026-09-04"
+     },
+     "amountPaid": 100,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-06",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-11-19"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-115",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-05-04",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 250,
+    "employedAny": false,
+    "events": {},
+    "receiving": [],
+    "id": "T16",
+    "barriers": [
+     "complex",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-04",
+      "verified": "2026-05-08",
+      "docs": "2026-05-16",
+      "applied": "2026-05-24",
+      "decided": "2026-06-20",
+      "paid": "2026-06-29"
+     },
+     "amountPaid": 180,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-04",
+      "verified": "2026-05-10",
+      "docs": "2026-05-14",
+      "applied": "2026-05-23",
+      "decided": "2026-07-19",
+      "paid": "2026-08-11"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-06-18",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-10-01"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-116",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-29",
+   "hh": {
+    "id": "D1",
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 547,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "complex",
+     "docCost",
+     "distance",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-29",
+      "verified": "2026-07-09",
+      "docs": "2026-07-18",
+      "applied": "2026-07-20",
+      "decided": "2026-09-03",
+      "paid": "2026-10-03"
+     },
+     "amountPaid": 50,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-29",
+      "verified": "2026-07-07",
+      "docs": "2026-07-10",
+      "applied": "2026-07-17",
+      "decided": "2026-08-03",
+      "paid": "2026-08-11"
+     },
+     "amountPaid": 200,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-29",
+      "verified": "2026-07-05",
+      "docs": "2026-07-11",
+      "applied": "2026-07-18",
+      "decided": "2026-09-04",
+      "paid": "2026-09-25"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-29",
+      "verified": "2026-07-03",
+      "docs": "2026-07-15",
+      "applied": "2026-07-24",
+      "decided": "2026-09-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-13",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-117",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-09-18",
+   "hh": {
+    "id": "D2",
+    "jur": "BR",
+    "adults": 3,
+    "children": 1,
+    "income": 354,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-09-18",
+      "verified": "2026-09-23",
+      "docs": "2026-09-30",
+      "applied": "2026-10-09",
+      "decided": "2026-12-06"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-09-18",
+      "verified": "2026-09-23",
+      "docs": "2026-09-26",
+      "applied": "2026-10-05",
+      "decided": "2026-11-30",
+      "paid": "2026-12-29"
+     },
+     "amountPaid": 50,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-09-18",
+      "verified": "2026-09-27",
+      "docs": "2026-10-09",
+      "applied": "2026-10-15",
+      "decided": "2026-11-04"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-09-18",
+      "verified": "2026-09-27"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-11-02",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-118",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-05-08",
+   "hh": {
+    "id": "D3",
+    "jur": "BR",
+    "adults": 3,
+    "children": 1,
+    "income": 586,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": true,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-08",
+      "verified": "2026-05-13",
+      "docs": "2026-05-20",
+      "applied": "2026-05-23",
+      "decided": "2026-06-17",
+      "paid": "2026-07-13"
+     },
+     "amountPaid": 50,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-05-08",
+      "reviewed": "2026-05-17"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-05-08",
+      "verified": "2026-05-15",
+      "docs": "2026-05-23",
+      "applied": "2026-05-27",
+      "decided": "2026-07-03"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-08",
+      "verified": "2026-05-13",
+      "docs": "2026-05-20",
+      "applied": "2026-05-23",
+      "decided": "2026-06-09",
+      "paid": "2026-06-28"
+     },
+     "amountPaid": 300,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-08",
+      "verified": "2026-05-17",
+      "docs": "2026-05-29",
+      "applied": "2026-06-01",
+      "decided": "2026-07-22",
+      "paid": "2026-08-04"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-08",
+      "verified": "2026-05-12",
+      "docs": "2026-05-15",
+      "applied": "2026-05-21",
+      "decided": "2026-07-09",
+      "paid": "2026-07-24"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-06-22",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-10-05"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-119",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-12",
+   "hh": {
+    "id": "D4",
+    "jur": "BR",
+    "adults": 3,
+    "children": 0,
+    "income": 270,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "complex",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-12",
+      "verified": "2026-08-15",
+      "docs": "2026-08-18",
+      "applied": "2026-08-27",
+      "decided": "2026-09-16",
+      "paid": "2026-09-28"
+     },
+     "amountPaid": 180,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-08-12",
+      "verified": "2026-08-18",
+      "docs": "2026-08-26",
+      "applied": "2026-08-30",
+      "decided": "2026-09-21"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-12",
+      "verified": "2026-08-22",
+      "docs": "2026-09-03",
+      "applied": "2026-09-07",
+      "decided": "2026-10-08",
+      "paid": "2026-11-03"
+     },
+     "amountPaid": 300,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-08-12",
+      "reviewed": "2026-08-17"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-09-26",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-120",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-21",
+   "hh": {
+    "id": "D5",
+    "jur": "BR",
+    "adults": 3,
+    "children": 0,
+    "income": 1048,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-21",
+      "reviewed": "2026-10-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-05",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-121",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-15",
+   "hh": {
+    "id": "D6",
+    "jur": "BR",
+    "adults": 2,
+    "children": 0,
+    "income": 696,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CARE",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-08-15",
+      "verified": "2026-08-22",
+      "docs": "2026-08-27"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-MAT",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-08-15",
+      "verified": "2026-08-22",
+      "docs": "2026-09-03"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-08-15",
+      "verified": "2026-08-20",
+      "docs": "2026-08-24",
+      "applied": "2026-09-02",
+      "decided": "2026-10-04"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Missing documents",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-08-15",
+      "verified": "2026-08-25",
+      "docs": "2026-09-01"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-09-29",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-122",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-09-17",
+   "hh": {
+    "id": "D7",
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 499,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": true,
+    "barriers": [
+     "complex",
+     "docCost",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-09-17",
+      "verified": "2026-09-27",
+      "docs": "2026-10-06",
+      "applied": "2026-10-12",
+      "decided": "2026-10-29",
+      "paid": "2026-11-06"
+     },
+     "amountPaid": 50,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-09-17",
+      "reviewed": "2026-09-24"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-09-17",
+      "verified": "2026-09-20",
+      "docs": "2026-10-02",
+      "applied": "2026-10-06",
+      "decided": "2026-11-09"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-09-17",
+      "verified": "2026-09-25",
+      "docs": "2026-10-06",
+      "applied": "2026-10-15",
+      "decided": "2026-12-03",
+      "paid": "2026-12-13"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-09-17",
+      "verified": "2026-09-21",
+      "docs": "2026-09-28",
+      "applied": "2026-10-01"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-11-01",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-123",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-18",
+   "hh": {
+    "id": "D8",
+    "jur": "BR",
+    "adults": 3,
+    "children": 2,
+    "income": 642,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": true,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "docCost",
+     "distance",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-26",
+      "docs": "2026-11-06",
+      "applied": "2026-11-15",
+      "decided": "2026-12-03",
+      "paid": "2027-01-03"
+     },
+     "amountPaid": 180,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-22",
+      "docs": "2026-11-03"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-24",
+      "docs": "2026-11-04",
+      "applied": "2026-11-07"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-27",
+      "docs": "2026-11-06",
+      "applied": "2026-11-10",
+      "decided": "2026-12-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-26",
+      "docs": "2026-11-06",
+      "applied": "2026-11-13",
+      "decided": "2027-01-06",
+      "paid": "2027-01-23"
+     },
+     "amountPaid": 300,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-22",
+      "docs": "2026-10-28",
+      "applied": "2026-11-02",
+      "decided": "2026-12-19",
+      "paid": "2027-01-17"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-21"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-02",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-124",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-16",
+   "hh": {
+    "id": "D9",
+    "jur": "BR",
+    "adults": 3,
+    "children": 2,
+    "income": 218,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-16",
+      "verified": "2026-06-21",
+      "docs": "2026-06-27",
+      "applied": "2026-07-03",
+      "decided": "2026-07-20"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-16",
+      "verified": "2026-06-22",
+      "docs": "2026-06-28",
+      "applied": "2026-07-04",
+      "decided": "2026-08-21",
+      "paid": "2026-09-06"
+     },
+     "amountPaid": 100,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-16",
+      "reviewed": "2026-06-20"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-06-16",
+      "verified": "2026-06-24",
+      "docs": "2026-06-29"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-16",
+      "verified": "2026-06-20",
+      "docs": "2026-07-01",
+      "applied": "2026-07-07",
+      "decided": "2026-08-05",
+      "paid": "2026-09-05"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-16",
+      "verified": "2026-06-23",
+      "docs": "2026-07-02",
+      "applied": "2026-07-05",
+      "decided": "2026-08-21"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Missing documents",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-07-31",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-125",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-07-03",
+   "hh": {
+    "id": "D10",
+    "jur": "BR",
+    "adults": 3,
+    "children": 0,
+    "income": 903,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-03",
+      "verified": "2026-07-11",
+      "docs": "2026-07-14",
+      "applied": "2026-07-16",
+      "decided": "2026-08-31",
+      "paid": "2026-09-18"
+     },
+     "amountPaid": 120,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-17",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-126",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-18",
+   "hh": {
+    "id": "D11",
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 347,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": true,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": true,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "complex",
+     "docCost",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-18",
+      "verified": "2026-06-26",
+      "docs": "2026-07-01",
+      "applied": "2026-07-10",
+      "decided": "2026-08-03"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-18",
+      "verified": "2026-06-26",
+      "docs": "2026-07-04",
+      "applied": "2026-07-06",
+      "decided": "2026-08-21",
+      "paid": "2026-09-18"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-18",
+      "verified": "2026-06-21",
+      "docs": "2026-06-28",
+      "applied": "2026-07-07",
+      "decided": "2026-08-21",
+      "paid": "2026-09-10"
+     },
+     "amountPaid": 300,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-LEGAL",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-18",
+      "reviewed": "2026-06-27"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-18",
+      "verified": "2026-06-21",
+      "docs": "2026-06-29",
+      "applied": "2026-07-02",
+      "decided": "2026-08-27",
+      "paid": "2026-09-22"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-06-18",
+      "verified": "2026-06-24"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-02",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-127",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-07",
+   "hh": {
+    "id": "D12",
+    "jur": "BR",
+    "adults": 1,
+    "children": 3,
+    "income": 584,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex",
+     "docCost",
+     "distrust",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-08-07",
+      "verified": "2026-08-11",
+      "docs": "2026-08-16"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-07",
+      "verified": "2026-08-13",
+      "docs": "2026-08-24",
+      "applied": "2026-09-02",
+      "decided": "2026-10-21",
+      "paid": "2026-11-05"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-08-07",
+      "reviewed": "2026-08-13"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-08-07",
+      "verified": "2026-08-13",
+      "docs": "2026-08-19"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-09-21",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-128",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-18",
+   "hh": {
+    "id": "D13",
+    "jur": "BR",
+    "adults": 3,
+    "children": 1,
+    "income": 181,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-18",
+      "reviewed": "2026-10-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-18",
+      "reviewed": "2026-10-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-28",
+      "docs": "2026-11-06",
+      "applied": "2026-11-08",
+      "decided": "2026-12-20"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-18",
+      "verified": "2026-10-21",
+      "docs": "2026-10-28",
+      "applied": "2026-11-06",
+      "decided": "2026-12-28"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-12-02",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-03-17"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-129",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-04",
+   "hh": {
+    "id": "D14",
+    "jur": "BR",
+    "adults": 1,
+    "children": 2,
+    "income": 637,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex",
+     "docCost",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-04",
+      "verified": "2026-10-12",
+      "docs": "2026-10-22",
+      "applied": "2026-10-26",
+      "decided": "2026-12-06",
+      "paid": "2026-12-27"
+     },
+     "amountPaid": 100,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-04",
+      "verified": "2026-10-07",
+      "docs": "2026-10-16",
+      "applied": "2026-10-19",
+      "decided": "2026-12-05",
+      "paid": "2026-12-19"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-04",
+      "verified": "2026-10-11",
+      "docs": "2026-10-20",
+      "applied": "2026-10-24",
+      "decided": "2026-12-12",
+      "paid": "2026-12-23"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-11-18",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-130",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-10",
+   "hh": {
+    "id": "D15",
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 1265,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": true,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": true,
+    "barriers": [
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-HI",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-10",
+      "verified": "2026-10-18",
+      "docs": "2026-10-26",
+      "applied": "2026-11-03",
+      "decided": "2026-12-27"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-10",
+      "verified": "2026-10-17",
+      "docs": "2026-10-22",
+      "applied": "2026-10-25",
+      "decided": "2026-12-08"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-10-10",
+      "verified": "2026-10-14"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-11-24",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-131",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-23",
+   "hh": {
+    "id": "D16",
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 521,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-MAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-23",
+      "verified": "2026-06-27",
+      "docs": "2026-07-01",
+      "applied": "2026-07-06",
+      "decided": "2026-08-19",
+      "paid": "2026-09-10"
+     },
+     "amountPaid": 100,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-23",
+      "verified": "2026-06-27",
+      "docs": "2026-06-30",
+      "applied": "2026-07-09",
+      "decided": "2026-08-29",
+      "paid": "2026-09-28"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-07",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-132",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-07-01",
+   "hh": {
+    "id": "D17",
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 356,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-01",
+      "verified": "2026-07-10",
+      "docs": "2026-07-15",
+      "applied": "2026-07-22",
+      "decided": "2026-08-22",
+      "paid": "2026-09-14"
+     },
+     "amountPaid": 180,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-07-01",
+      "verified": "2026-07-06",
+      "docs": "2026-07-11",
+      "applied": "2026-07-15",
+      "decided": "2026-08-01"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-01",
+      "verified": "2026-07-10",
+      "docs": "2026-07-19",
+      "applied": "2026-07-22",
+      "decided": "2026-09-10",
+      "paid": "2026-10-10"
+     },
+     "amountPaid": 200,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-07-01",
+      "reviewed": "2026-07-10"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-07-01",
+      "verified": "2026-07-06",
+      "docs": "2026-07-18",
+      "applied": "2026-07-21",
+      "decided": "2026-09-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-15",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-133",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-05-05",
+   "hh": {
+    "id": "D18",
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 631,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-ENVREP",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-05-05",
+      "reviewed": "2026-05-12"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-06-19",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-10-02"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-134",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-09-12",
+   "hh": {
+    "id": "D19",
+    "jur": "BR",
+    "adults": 2,
+    "children": 0,
+    "income": 1519,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "distrust",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-HI",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-09-12",
+      "verified": "2026-09-20",
+      "docs": "2026-09-23",
+      "applied": "2026-09-25",
+      "decided": "2026-11-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-09-12",
+      "verified": "2026-09-19",
+      "docs": "2026-09-28",
+      "applied": "2026-10-03",
+      "decided": "2026-10-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Income above threshold after verification",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-10-27",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-135",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-12",
+   "hh": {
+    "id": "D20",
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 849,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex",
+     "docCost",
+     "distance",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-06-12",
+      "verified": "2026-06-16"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-12",
+      "verified": "2026-06-22",
+      "docs": "2026-06-26",
+      "applied": "2026-06-29",
+      "decided": "2026-07-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-12",
+      "verified": "2026-06-17",
+      "docs": "2026-06-27",
+      "applied": "2026-07-01",
+      "decided": "2026-08-12"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-07-27",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-136",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-27",
+   "hh": {
+    "id": "D21",
+    "jur": "BR",
+    "adults": 1,
+    "children": 2,
+    "income": 192,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "docCost",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-08-27",
+      "reviewed": "2026-09-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-08-27",
+      "verified": "2026-08-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-27",
+      "verified": "2026-08-31",
+      "docs": "2026-09-04",
+      "applied": "2026-09-12",
+      "decided": "2026-10-27",
+      "paid": "2026-11-22"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-10-11",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t36",
+     "to": "social",
+     "from": "law",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-11",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-137",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-11-08",
+   "hh": {
+    "id": "D22",
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 1376,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-08",
+      "verified": "2026-11-16",
+      "docs": "2026-11-26",
+      "applied": "2026-12-03",
+      "decided": "2027-01-05",
+      "paid": "2027-02-03"
+     },
+     "amountPaid": 120,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-08",
+      "verified": "2026-11-12",
+      "docs": "2026-11-22",
+      "applied": "2026-11-28",
+      "decided": "2027-01-05",
+      "paid": "2027-01-29"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-08",
+      "verified": "2026-11-12",
+      "docs": "2026-11-16",
+      "applied": "2026-11-24",
+      "decided": "2026-12-22",
+      "paid": "2027-01-16"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-12-23",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-04-07"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-138",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-07-12",
+   "hh": {
+    "id": "D23",
+    "jur": "BR",
+    "adults": 3,
+    "children": 0,
+    "income": 275,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-07-12",
+      "reviewed": "2026-07-18"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-12",
+      "verified": "2026-07-21",
+      "docs": "2026-07-29",
+      "applied": "2026-07-31",
+      "decided": "2026-08-16",
+      "paid": "2026-09-11"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-07-12",
+      "verified": "2026-07-22",
+      "docs": "2026-07-29",
+      "applied": "2026-08-01",
+      "decided": "2026-08-29"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-07-12",
+      "verified": "2026-07-20",
+      "docs": "2026-07-24",
+      "applied": "2026-07-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-26",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-139",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-24",
+   "hh": {
+    "id": "D24",
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 1542,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": true,
+    "barriers": [
+     "didNotKnow",
+     "distance",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-24",
+      "verified": "2026-08-31",
+      "docs": "2026-09-11",
+      "applied": "2026-09-16",
+      "decided": "2026-10-05",
+      "paid": "2026-10-14"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-08-24",
+      "reviewed": "2026-08-31"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-10-08",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-01-21"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-140",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-06-05",
+   "hh": {
+    "id": "D25",
+    "jur": "BR",
+    "adults": 3,
+    "children": 3,
+    "income": 493,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-15",
+      "docs": "2026-06-19",
+      "applied": "2026-06-23",
+      "decided": "2026-08-20",
+      "paid": "2026-09-11"
+     },
+     "amountPaid": 180,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-14",
+      "docs": "2026-06-19",
+      "applied": "2026-06-24",
+      "decided": "2026-08-21"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-05",
+      "reviewed": "2026-06-12"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-05",
+      "reviewed": "2026-06-11"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-12",
+      "docs": "2026-06-18",
+      "applied": "2026-06-21",
+      "decided": "2026-07-31",
+      "paid": "2026-08-16"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-07-20",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-11-02"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-BR-141",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-11-14",
+   "hh": {
+    "id": "D26",
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 1025,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-11-14",
+      "verified": "2026-11-17",
+      "docs": "2026-11-28",
+      "applied": "2026-12-02"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-14",
+      "verified": "2026-11-17",
+      "docs": "2026-11-28",
+      "applied": "2026-12-07",
+      "decided": "2027-01-26",
+      "paid": "2027-02-09"
+     },
+     "amountPaid": 120,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-29",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-142",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-07-05",
+   "hh": {
+    "id": "D27",
+    "jur": "BR",
+    "adults": 3,
+    "children": 3,
+    "income": 309,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-12",
+      "docs": "2026-07-19",
+      "applied": "2026-07-24",
+      "decided": "2026-09-12",
+      "paid": "2026-09-21"
+     },
+     "amountPaid": 180,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-10",
+      "docs": "2026-07-16",
+      "applied": "2026-07-20",
+      "decided": "2026-08-11",
+      "paid": "2026-09-03"
+     },
+     "amountPaid": 150,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-10",
+      "docs": "2026-07-14",
+      "applied": "2026-07-20",
+      "decided": "2026-08-05",
+      "paid": "2026-08-25"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-EMG",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-08",
+      "docs": "2026-07-18",
+      "applied": "2026-07-27",
+      "decided": "2026-08-19"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-11"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-08",
+      "docs": "2026-07-13",
+      "applied": "2026-07-22",
+      "decided": "2026-08-06"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-08-19",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-143",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-08-28",
+   "hh": {
+    "id": "D28",
+    "jur": "BR",
+    "adults": 1,
+    "children": 2,
+    "income": 364,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-28",
+      "verified": "2026-09-06",
+      "docs": "2026-09-13",
+      "applied": "2026-09-18",
+      "decided": "2026-11-12",
+      "paid": "2026-12-06"
+     },
+     "amountPaid": 180,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-CA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-08-28",
+      "verified": "2026-09-07",
+      "docs": "2026-09-18",
+      "applied": "2026-09-24",
+      "decided": "2026-11-13"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-08-28",
+      "verified": "2026-09-01",
+      "docs": "2026-09-13",
+      "applied": "2026-09-18"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-08-28",
+      "verified": "2026-09-07",
+      "docs": "2026-09-11",
+      "applied": "2026-09-17"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "BR-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-28",
+      "verified": "2026-09-02",
+      "docs": "2026-09-09",
+      "applied": "2026-09-13",
+      "decided": "2026-10-01",
+      "paid": "2026-10-28"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-10-12",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-144",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-05-03",
+   "hh": {
+    "id": "D29",
+    "jur": "BR",
+    "adults": 1,
+    "children": 1,
+    "income": 394,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-03",
+      "verified": "2026-05-13",
+      "docs": "2026-05-17",
+      "applied": "2026-05-21",
+      "decided": "2026-06-16",
+      "paid": "2026-07-03"
+     },
+     "amountPaid": 50,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-03",
+      "verified": "2026-05-06",
+      "docs": "2026-05-12",
+      "applied": "2026-05-21",
+      "decided": "2026-07-12",
+      "paid": "2026-07-22"
+     },
+     "amountPaid": 200,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-03",
+      "verified": "2026-05-06",
+      "docs": "2026-05-16",
+      "applied": "2026-05-23",
+      "decided": "2026-06-17",
+      "paid": "2026-07-12"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "BR-MAT",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-05-03",
+      "verified": "2026-05-08",
+      "docs": "2026-05-13",
+      "applied": "2026-05-15",
+      "decided": "2026-06-29"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-06-17",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-BR-145",
+   "demo": true,
+   "jur": "BR",
+   "created": "2026-10-01",
+   "hh": {
+    "id": "D30",
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 678,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "docCost",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "BR-MAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-04",
+      "docs": "2026-10-10",
+      "applied": "2026-10-18",
+      "decided": "2026-12-06"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-07",
+      "docs": "2026-10-19",
+      "applied": "2026-10-24",
+      "decided": "2026-12-15"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Missing documents",
+     "decision": "rejected"
+    },
+    {
+     "entId": "BR-ENVREP",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-09",
+      "docs": "2026-10-19",
+      "applied": "2026-10-21",
+      "decided": "2026-11-06",
+      "paid": "2026-11-19"
+     },
+     "amountPaid": 0,
+     "evidence": "Inspection record received",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-11-15",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t45",
+     "to": "social",
+     "from": "law",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-06",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-02-28"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-146",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-05-21",
+   "hh": {
+    "id": "D31",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 503,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": true,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HEAT",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-05-21",
+      "verified": "2026-05-25"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-21",
+      "verified": "2026-05-31",
+      "docs": "2026-06-08",
+      "applied": "2026-06-16",
+      "decided": "2026-07-28",
+      "paid": "2026-08-14"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-LEGAL",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-05-21",
+      "verified": "2026-05-25",
+      "docs": "2026-05-29",
+      "applied": "2026-06-07"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-05-21",
+      "verified": "2026-05-31",
+      "docs": "2026-06-09",
+      "applied": "2026-06-12",
+      "decided": "2026-08-06"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-07-05",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t46",
+     "to": "econ",
+     "from": "social",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-19",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-147",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-11-13",
+   "hh": {
+    "id": "D32",
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 664,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": true,
+     "birth": true,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CARE",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-11-13",
+      "verified": "2026-11-23",
+      "docs": "2026-12-05",
+      "applied": "2026-12-10",
+      "decided": "2027-02-01"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-MAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-13",
+      "verified": "2026-11-23",
+      "docs": "2026-11-26",
+      "applied": "2026-11-29",
+      "decided": "2026-12-22",
+      "paid": "2027-01-14"
+     },
+     "amountPaid": 90,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-11-13",
+      "verified": "2026-11-19",
+      "docs": "2026-12-01",
+      "applied": "2026-12-03",
+      "decided": "2026-12-20"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-ENVREP",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-11-13",
+      "reviewed": "2026-11-19"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-28",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t47",
+     "to": "law",
+     "from": "econ",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-16",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-04-12"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-148",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-08",
+   "hh": {
+    "id": "D33",
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 287,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-08",
+      "verified": "2026-07-18",
+      "docs": "2026-07-21",
+      "applied": "2026-07-25",
+      "decided": "2026-08-22",
+      "paid": "2026-08-30"
+     },
+     "amountPaid": 110,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-08",
+      "verified": "2026-07-12",
+      "docs": "2026-07-22",
+      "applied": "2026-07-27",
+      "decided": "2026-09-15",
+      "paid": "2026-10-16"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-08",
+      "verified": "2026-07-18",
+      "docs": "2026-07-25",
+      "applied": "2026-07-27",
+      "decided": "2026-08-11",
+      "paid": "2026-08-24"
+     },
+     "amountPaid": 250,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-08-22",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-149",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-10-10",
+   "hh": {
+    "id": "D34",
+    "jur": "VA",
+    "adults": 1,
+    "children": 1,
+    "income": 1266,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": true,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance"
+    ]
+   },
+   "items": [],
+   "assigned": "social",
+   "deadline": "2026-11-24",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-150",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-11-18",
+   "hh": {
+    "id": "D35",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 1510,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": false,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CARE",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-11-18",
+      "verified": "2026-11-21",
+      "docs": "2026-11-29",
+      "applied": "2026-12-06",
+      "decided": "2027-01-28"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-18",
+      "verified": "2026-11-27",
+      "docs": "2026-12-01",
+      "applied": "2026-12-07",
+      "decided": "2026-12-24",
+      "paid": "2027-01-23"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2027-01-02",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-151",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-22",
+   "hh": {
+    "id": "D36",
+    "jur": "VA",
+    "adults": 3,
+    "children": 1,
+    "income": 932,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-07-22",
+      "verified": "2026-07-28"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-22",
+      "verified": "2026-07-27",
+      "docs": "2026-08-07",
+      "applied": "2026-08-15",
+      "decided": "2026-10-03",
+      "paid": "2026-10-29"
+     },
+     "amountPaid": 110,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-09-05",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t51",
+     "to": "social",
+     "from": "law",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-10",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-152",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-06-26",
+   "hh": {
+    "id": "D37",
+    "jur": "VA",
+    "adults": 2,
+    "children": 2,
+    "income": 865,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": true,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-26",
+      "verified": "2026-06-29",
+      "docs": "2026-07-06",
+      "applied": "2026-07-10",
+      "decided": "2026-08-16",
+      "paid": "2026-09-10"
+     },
+     "amountPaid": 80,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-10",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-153",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-08",
+   "hh": {
+    "id": "D38",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 239,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-08",
+      "verified": "2026-07-14",
+      "docs": "2026-07-18",
+      "applied": "2026-07-21",
+      "decided": "2026-09-12",
+      "paid": "2026-10-02"
+     },
+     "amountPaid": 160,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-08",
+      "verified": "2026-07-11",
+      "docs": "2026-07-15",
+      "applied": "2026-07-21",
+      "decided": "2026-08-31",
+      "paid": "2026-10-02"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-07-08",
+      "verified": "2026-07-18"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-22",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t53",
+     "to": "law",
+     "from": "econ",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-09",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-154",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-11-02",
+   "hh": {
+    "id": "D39",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 319,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "complex",
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-11-02",
+      "verified": "2026-11-07"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-11-02",
+      "reviewed": "2026-11-09"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-11-02",
+      "verified": "2026-11-06",
+      "docs": "2026-11-16",
+      "applied": "2026-11-23",
+      "decided": "2027-01-14"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-02",
+      "verified": "2026-11-09",
+      "docs": "2026-11-12",
+      "applied": "2026-11-16",
+      "decided": "2026-12-19",
+      "paid": "2027-01-11"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVREP",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-02",
+      "verified": "2026-11-06",
+      "docs": "2026-11-17",
+      "applied": "2026-11-19",
+      "decided": "2026-12-25",
+      "paid": "2027-01-04"
+     },
+     "amountPaid": 0,
+     "evidence": "Inspection record received",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-12-17",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-155",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-23",
+   "hh": {
+    "id": "D40",
+    "jur": "VA",
+    "adults": 3,
+    "children": 1,
+    "income": 504,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "docCost",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-23",
+      "verified": "2026-07-26",
+      "docs": "2026-07-29",
+      "applied": "2026-08-05",
+      "decided": "2026-09-25",
+      "paid": "2026-10-05"
+     },
+     "amountPaid": 160,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-23",
+      "verified": "2026-08-01",
+      "docs": "2026-08-04",
+      "applied": "2026-08-12",
+      "decided": "2026-09-28",
+      "paid": "2026-10-13"
+     },
+     "amountPaid": 40,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-23",
+      "verified": "2026-07-31",
+      "docs": "2026-08-05",
+      "applied": "2026-08-11",
+      "decided": "2026-09-07",
+      "paid": "2026-09-21"
+     },
+     "amountPaid": 150,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-09-06",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-12-20"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-156",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-10",
+   "hh": {
+    "id": "D41",
+    "jur": "VA",
+    "adults": 3,
+    "children": 0,
+    "income": 798,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-07-10",
+      "verified": "2026-07-15",
+      "docs": "2026-07-23"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-24",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-157",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-10-01",
+   "hh": {
+    "id": "D42",
+    "jur": "VA",
+    "adults": 1,
+    "children": 3,
+    "income": 500,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": true,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-01",
+      "reviewed": "2026-10-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-10",
+      "docs": "2026-10-18",
+      "applied": "2026-10-22",
+      "decided": "2026-11-20",
+      "paid": "2026-12-22"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-07",
+      "docs": "2026-10-15",
+      "applied": "2026-10-23",
+      "decided": "2026-11-18"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-LEGAL",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-06",
+      "docs": "2026-10-12",
+      "applied": "2026-10-18",
+      "decided": "2026-11-08"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-ENVREP",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-01",
+      "verified": "2026-10-06",
+      "docs": "2026-10-15",
+      "applied": "2026-10-17",
+      "decided": "2026-11-14",
+      "paid": "2026-12-13"
+     },
+     "amountPaid": 0,
+     "evidence": "Inspection record received",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-11-15",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-158",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-10",
+   "hh": {
+    "id": "D43",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 415,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-07-10",
+      "verified": "2026-07-17",
+      "docs": "2026-07-22",
+      "applied": "2026-07-24",
+      "decided": "2026-09-15"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-07-10",
+      "verified": "2026-07-14",
+      "docs": "2026-07-25",
+      "applied": "2026-07-30",
+      "decided": "2026-09-27"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Deadline missed",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-07-10",
+      "verified": "2026-07-15",
+      "docs": "2026-07-24",
+      "applied": "2026-07-26",
+      "decided": "2026-09-02"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-24",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-12-07"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-159",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-05-04",
+   "hh": {
+    "id": "D44",
+    "jur": "VA",
+    "adults": 3,
+    "children": 0,
+    "income": 179,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-05-04",
+      "reviewed": "2026-05-08"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-04",
+      "verified": "2026-05-07",
+      "docs": "2026-05-11",
+      "applied": "2026-05-19",
+      "decided": "2026-07-12",
+      "paid": "2026-07-30"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-06-18",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-10-01"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-160",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-10-07",
+   "hh": {
+    "id": "D45",
+    "jur": "VA",
+    "adults": 3,
+    "children": 2,
+    "income": 410,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": true,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-10-07",
+      "verified": "2026-10-15",
+      "docs": "2026-10-21",
+      "applied": "2026-10-29"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-07",
+      "verified": "2026-10-14",
+      "docs": "2026-10-25",
+      "applied": "2026-11-01",
+      "decided": "2026-12-30",
+      "paid": "2027-01-31"
+     },
+     "amountPaid": 80,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-10-07",
+      "reviewed": "2026-10-16"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "VA-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-10-07",
+      "verified": "2026-10-13",
+      "docs": "2026-10-21",
+      "applied": "2026-10-25",
+      "decided": "2026-11-27",
+      "paid": "2026-12-19"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVREP",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-10-07",
+      "verified": "2026-10-14"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-11-21",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-161",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-10-27",
+   "hh": {
+    "id": "D46",
+    "jur": "VA",
+    "adults": 2,
+    "children": 2,
+    "income": 1257,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-ENVPART",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-10-27",
+      "verified": "2026-11-03",
+      "docs": "2026-11-06",
+      "applied": "2026-11-10",
+      "decided": "2026-12-07"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Missing documents",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-12-11",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-162",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-09-24",
+   "hh": {
+    "id": "D47",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 1338,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": true,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-09-24",
+      "verified": "2026-09-28",
+      "docs": "2026-10-04",
+      "applied": "2026-10-06",
+      "decided": "2026-11-27",
+      "paid": "2026-12-05"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVPART",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-09-24",
+      "verified": "2026-09-28",
+      "docs": "2026-10-05"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-11-08",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-163",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-05-23",
+   "hh": {
+    "id": "D48",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 520,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": true,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "complex",
+     "docCost",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-05-23",
+      "reviewed": "2026-05-28"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-05-23",
+      "verified": "2026-05-30",
+      "docs": "2026-06-05",
+      "applied": "2026-06-09",
+      "decided": "2026-07-14"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Budget limit reached",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-23",
+      "verified": "2026-05-30",
+      "docs": "2026-06-06",
+      "applied": "2026-06-12",
+      "decided": "2026-08-10",
+      "paid": "2026-08-27"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-07-07",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-10-20"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-164",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-06-22",
+   "hh": {
+    "id": "D49",
+    "jur": "VA",
+    "adults": 3,
+    "children": 3,
+    "income": 1432,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": true
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-22",
+      "verified": "2026-06-28",
+      "docs": "2026-07-04",
+      "applied": "2026-07-12",
+      "decided": "2026-09-03",
+      "paid": "2026-09-24"
+     },
+     "amountPaid": 120,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-22",
+      "verified": "2026-07-02",
+      "docs": "2026-07-05",
+      "applied": "2026-07-10",
+      "decided": "2026-09-07"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Income above threshold after verification",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-06",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-165",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-11-07",
+   "hh": {
+    "id": "D50",
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 313,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": true,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": true,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CARE",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-07",
+      "verified": "2026-11-12",
+      "docs": "2026-11-21",
+      "applied": "2026-11-24",
+      "decided": "2026-12-18",
+      "paid": "2027-01-04"
+     },
+     "amountPaid": 110,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-11-07",
+      "verified": "2026-11-10",
+      "docs": "2026-11-22",
+      "applied": "2026-11-29",
+      "decided": "2026-12-17"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-11-07",
+      "verified": "2026-11-17",
+      "docs": "2026-11-26",
+      "applied": "2026-12-03",
+      "decided": "2026-12-25"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-11-07",
+      "verified": "2026-11-15",
+      "docs": "2026-11-22",
+      "applied": "2026-11-26",
+      "decided": "2027-01-09"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Missing documents",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-LEGAL",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-11-07",
+      "verified": "2026-11-10",
+      "docs": "2026-11-18",
+      "applied": "2026-11-22"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-22",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-166",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-09-03",
+   "hh": {
+    "id": "D51",
+    "jur": "VA",
+    "adults": 2,
+    "children": 2,
+    "income": 1148,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-09-03",
+      "verified": "2026-09-13",
+      "docs": "2026-09-20",
+      "applied": "2026-09-22",
+      "decided": "2026-11-15",
+      "paid": "2026-12-11"
+     },
+     "amountPaid": 80,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-09-03",
+      "verified": "2026-09-12",
+      "docs": "2026-09-20",
+      "applied": "2026-09-23",
+      "decided": "2026-11-01",
+      "paid": "2026-11-12"
+     },
+     "amountPaid": 0,
+     "evidence": "Health card issued",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "verified",
+     "dates": {
+      "identified": "2026-09-03",
+      "verified": "2026-09-13"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-10-18",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t66",
+     "to": "social",
+     "from": "law",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-19",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-167",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-04",
+   "hh": {
+    "id": "D52",
+    "jur": "VA",
+    "adults": 1,
+    "children": 3,
+    "income": 614,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-07-04",
+      "verified": "2026-07-09",
+      "docs": "2026-07-17",
+      "applied": "2026-07-20",
+      "decided": "2026-08-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Income above threshold after verification",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-07-04",
+      "verified": "2026-07-09",
+      "docs": "2026-07-14"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-07-04",
+      "verified": "2026-07-07",
+      "docs": "2026-07-14",
+      "applied": "2026-07-22",
+      "decided": "2026-08-17"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Missing documents",
+     "decision": "rejected"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-08-18",
+   "notes": [],
+   "referrals": [],
+   "tasks": [
+    {
+     "id": "t67",
+     "to": "econ",
+     "from": "social",
+     "text": "Check outstanding documents with the household",
+     "due": "2026-12-22",
+     "done": false
+    }
+   ],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-168",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-11-14",
+   "hh": {
+    "id": "D53",
+    "jur": "VA",
+    "adults": 1,
+    "children": 3,
+    "income": 797,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": true,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "complex",
+     "docCost",
+     "distrust",
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-14",
+      "verified": "2026-11-21",
+      "docs": "2026-11-27",
+      "applied": "2026-12-05",
+      "decided": "2026-12-29",
+      "paid": "2027-01-30"
+     },
+     "amountPaid": 120,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-11-14",
+      "verified": "2026-11-22",
+      "docs": "2026-12-03",
+      "applied": "2026-12-11",
+      "decided": "2027-01-27",
+      "paid": "2027-02-09"
+     },
+     "amountPaid": 0,
+     "evidence": "Information received from the authority",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-12-29",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2027-04-13"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-169",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-05",
+   "hh": {
+    "id": "D54",
+    "jur": "VA",
+    "adults": 1,
+    "children": 2,
+    "income": 930,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 1,
+    "healthInsured": false,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex",
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-CARE",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-13",
+      "docs": "2026-07-20",
+      "applied": "2026-07-24",
+      "decided": "2026-08-16"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-07-05",
+      "verified": "2026-07-10",
+      "docs": "2026-07-22",
+      "applied": "2026-07-24"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-08-19",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-170",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-05-03",
+   "hh": {
+    "id": "D55",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 606,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": true
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "complex"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "docs",
+     "dates": {
+      "identified": "2026-05-03",
+      "verified": "2026-05-08",
+      "docs": "2026-05-11"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    },
+    {
+     "entId": "VA-ENVPART",
+     "stage": "applied",
+     "dates": {
+      "identified": "2026-05-03",
+      "verified": "2026-05-09",
+      "docs": "2026-05-19",
+      "applied": "2026-05-27"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": ""
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-06-17",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-171",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-05-20",
+   "hh": {
+    "id": "D56",
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 1345,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": true,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "insecure",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": true,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": true,
+    "barriers": [
+     "didNotKnow",
+     "distance"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-HI",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-05-20",
+      "reviewed": "2026-05-28"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    },
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-05-20",
+      "verified": "2026-05-27",
+      "docs": "2026-06-05",
+      "applied": "2026-06-12",
+      "decided": "2026-08-04"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Income above threshold after verification",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-ENVREP",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-05-20",
+      "verified": "2026-05-25",
+      "docs": "2026-06-01",
+      "applied": "2026-06-03",
+      "decided": "2026-07-27",
+      "paid": "2026-08-16"
+     },
+     "amountPaid": 0,
+     "evidence": "Inspection record received",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-07-04",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-172",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-06-05",
+   "hh": {
+    "id": "D57",
+    "jur": "VA",
+    "adults": 2,
+    "children": 3,
+    "income": 174,
+    "employedAny": false,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": false,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": true,
+     "death": false,
+     "illness": true,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow",
+     "complex",
+     "docCost",
+     "distrust"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-13",
+      "docs": "2026-06-16",
+      "applied": "2026-06-25",
+      "decided": "2026-08-12"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Residence requirement not met",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-10",
+      "docs": "2026-06-19",
+      "applied": "2026-06-28",
+      "decided": "2026-07-14",
+      "paid": "2026-07-26"
+     },
+     "amountPaid": 120,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-10",
+      "docs": "2026-06-20",
+      "applied": "2026-06-23",
+      "decided": "2026-07-28",
+      "paid": "2026-08-23"
+     },
+     "amountPaid": 150,
+     "evidence": "Payment decision and receipt",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HI",
+     "stage": "rejected",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-15",
+      "docs": "2026-06-18",
+      "applied": "2026-06-26",
+      "decided": "2026-08-04"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Income above threshold after verification",
+     "decision": "rejected"
+    },
+    {
+     "entId": "VA-EMG",
+     "stage": "pending",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-11",
+      "docs": "2026-06-17",
+      "applied": "2026-06-19",
+      "decided": "2026-08-09"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-MAT",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-06-05",
+      "verified": "2026-06-11",
+      "docs": "2026-06-14",
+      "applied": "2026-06-23",
+      "decided": "2026-08-13",
+      "paid": "2026-08-25"
+     },
+     "amountPaid": 90,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-07-20",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  },
+  {
+   "id": "RU-VA-173",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-07-24",
+   "hh": {
+    "id": "D58",
+    "jur": "VA",
+    "adults": 2,
+    "children": 2,
+    "income": 334,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "docCost"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-SA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-24",
+      "verified": "2026-07-30",
+      "docs": "2026-08-04",
+      "applied": "2026-08-10",
+      "decided": "2026-09-13",
+      "paid": "2026-09-25"
+     },
+     "amountPaid": 160,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-CA",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-07-24",
+      "verified": "2026-07-27",
+      "docs": "2026-08-06",
+      "applied": "2026-08-10",
+      "decided": "2026-08-30",
+      "paid": "2026-09-07"
+     },
+     "amountPaid": 80,
+     "evidence": "Bank statement",
+     "rejectReason": "",
+     "decision": "approved"
+    },
+    {
+     "entId": "VA-HEAT",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-07-24",
+      "reviewed": "2026-07-30"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "social",
+   "deadline": "2026-09-07",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-12-21"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-174",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-06-26",
+   "hh": {
+    "id": "D59",
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 617,
+    "employedAny": false,
+    "unemployedRegistered": true,
+    "elderly": false,
+    "disabled": false,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "own",
+    "events": {
+     "jobLoss": true,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": true,
+    "nearMining": false,
+    "pollutionHarm": false,
+    "barriers": [
+     "prevRejected"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-ENVINFO",
+     "stage": "not-eligible",
+     "dates": {
+      "identified": "2026-06-26",
+      "reviewed": "2026-07-03"
+     },
+     "amountPaid": null,
+     "evidence": "",
+     "rejectReason": "Not confirmed at professional verification"
+    }
+   ],
+   "assigned": "econ",
+   "deadline": "2026-08-10",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {
+    "done": "2026-11-23"
+   },
+   "followupDone": true
+  },
+  {
+   "id": "RU-VA-175",
+   "demo": true,
+   "jur": "VA",
+   "created": "2026-08-12",
+   "hh": {
+    "id": "D60",
+    "jur": "VA",
+    "adults": 3,
+    "children": 1,
+    "income": 1480,
+    "employedAny": true,
+    "unemployedRegistered": false,
+    "elderly": false,
+    "disabled": true,
+    "careCount": 0,
+    "healthInsured": true,
+    "housing": "rent",
+    "events": {
+     "jobLoss": false,
+     "birth": false,
+     "death": false,
+     "illness": false,
+     "separation": false,
+     "leavingCare": false
+    },
+    "receiving": [],
+    "legalIssue": false,
+    "envConcern": false,
+    "nearMining": true,
+    "pollutionHarm": false,
+    "barriers": [
+     "didNotKnow"
+    ]
+   },
+   "items": [
+    {
+     "entId": "VA-ENVPART",
+     "stage": "paid",
+     "dates": {
+      "identified": "2026-08-12",
+      "verified": "2026-08-22",
+      "docs": "2026-08-31",
+      "applied": "2026-09-09",
+      "decided": "2026-10-12",
+      "paid": "2026-11-04"
+     },
+     "amountPaid": 0,
+     "evidence": "Written comment submitted to the consultation",
+     "rejectReason": "",
+     "decision": "approved"
+    }
+   ],
+   "assigned": "law",
+   "deadline": "2026-09-26",
+   "notes": [],
+   "referrals": [],
+   "tasks": [],
+   "reductions": 0,
+   "followups": {},
+   "followupDone": false
+  }
+ ]
+}

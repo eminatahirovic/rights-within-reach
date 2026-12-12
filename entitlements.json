@@ -1,0 +1,1484 @@
+{
+ "note": "SYNTHETIC demonstration records for Breza and Vareš. Not legally verified.",
+ "version": "3.0.0",
+ "entitlements": [
+  {
+   "id": "BR-SA",
+   "jur": "BR",
+   "code": "SA",
+   "domain": "money",
+   "name": {
+    "en": "Cash social assistance",
+    "bs": "Novčana socijalna pomoć"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 250
+     },
+     {
+      "f": "employedAny",
+      "op": "eq",
+      "v": false
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 250,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 180,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": true,
+   "institution": {
+    "en": "Centre for social work",
+    "bs": "Centar za socijalni rad"
+   },
+   "documents": [
+    "ID card",
+    "Household composition certificate",
+    "Income statements for all members",
+    "Unemployment registration certificate"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit written request to the centre for social work",
+    "Home visit and assessment",
+    "Written decision",
+    "Monthly payment"
+   ],
+   "appeal": {
+    "en": "Appeal to the competent second-instance body (deadline to be verified)",
+    "bs": "Žalba nadležnom drugostepenom organu (rok provjeriti)"
+   },
+   "conflictsWith": [
+    "BR-MAT"
+   ],
+   "conflictNote": {
+    "en": "Synthetic rule: assumed mutually exclusive or counted as income. A lawyer must confirm.",
+    "bs": "Sintetičko pravilo: pretpostavlja se da se isključuju ili računaju kao prihod. Pravnik mora potvrditi."
+   },
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-CA",
+   "jur": "BR",
+   "code": "CA",
+   "domain": "family",
+   "name": {
+    "en": "Child allowance",
+    "bs": "Dječiji dodatak"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "children",
+      "op": "gte",
+      "v": 1
+     },
+     {
+      "f": "pcIncome",
+      "op": "lte",
+      "v": 350
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 350,
+   "thresholdBasis": "per capita",
+   "amount": 50,
+   "amountBasis": "perChild",
+   "countField": null,
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": true,
+   "institution": {
+    "en": "Centre for social work / child protection office",
+    "bs": "Centar za socijalni rad / služba dječije zaštite"
+   },
+   "documents": [
+    "ID card",
+    "Birth certificates of children",
+    "Household income statements",
+    "School enrolment certificate (children over 15)"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit request",
+    "Income check",
+    "Written decision",
+    "Monthly payment"
+   ],
+   "appeal": {
+    "en": "Appeal against the decision (deadline to be verified)",
+    "bs": "Žalba na rješenje (rok provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-CARE",
+   "jur": "BR",
+   "code": "CARE",
+   "domain": "care",
+   "name": {
+    "en": "Care and assistance allowance",
+    "bs": "Dodatak za njegu i pomoć drugog lica"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "careCount",
+      "op": "gte",
+      "v": 1
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 120,
+   "amountBasis": "perIndividual",
+   "countField": "careCount",
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Centre for social work",
+    "bs": "Centar za socijalni rad"
+   },
+   "documents": [
+    "ID card",
+    "Medical documentation",
+    "Assessment by the disability commission"
+   ],
+   "procedure": [
+    "Collect medical documentation",
+    "Submit request",
+    "Commission assessment",
+    "Written decision",
+    "Monthly payment"
+   ],
+   "appeal": {
+    "en": "Appeal and review of commission findings (to be verified)",
+    "bs": "Žalba i preispitivanje nalaza komisije (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-HEAT",
+   "jur": "BR",
+   "code": "HEAT",
+   "domain": "money",
+   "name": {
+    "en": "Heating and energy support",
+    "bs": "Pomoć za ogrjev i energiju"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 400
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 400,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 200,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "one-off",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "capped",
+   "meansTested": true,
+   "institution": {
+    "en": "City or municipal social services",
+    "bs": "Gradska ili općinska služba socijalne zaštite"
+   },
+   "documents": [
+    "ID card",
+    "Household income statements",
+    "Recent utility bill"
+   ],
+   "procedure": [
+    "Watch for the annual public call",
+    "Submit application within the call deadline",
+    "Ranking list",
+    "One-off payment"
+   ],
+   "appeal": {
+    "en": "Objection to the ranking list (to be verified)",
+    "bs": "Prigovor na rang-listu (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-HI",
+   "jur": "BR",
+   "code": "HI",
+   "domain": "health",
+   "name": {
+    "en": "Health insurance coverage",
+    "bs": "Zdravstveno osiguranje"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "healthInsured",
+      "op": "eq",
+      "v": false
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Employment service / health insurance fund",
+    "bs": "Služba za zapošljavanje / fond zdravstvenog osiguranja"
+   },
+   "documents": [
+    "ID card",
+    "Unemployment registration or social protection decision"
+   ],
+   "procedure": [
+    "Register with the employment service or centre for social work",
+    "Request insurance registration",
+    "Health card issued"
+   ],
+   "appeal": {
+    "en": "Complaint to the insurance fund (to be verified)",
+    "bs": "Prigovor fondu zdravstvenog osiguranja (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-EMG",
+   "jur": "BR",
+   "code": "EMG",
+   "domain": "money",
+   "name": {
+    "en": "One-off emergency assistance",
+    "bs": "Jednokratna novčana pomoć"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 350
+     }
+    ],
+    "any": [
+     {
+      "f": "jobLoss",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "death",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "illness",
+      "op": "eq",
+      "v": true
+     }
+    ]
+   },
+   "incomeThreshold": 350,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 300,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "one-off",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "capped",
+   "meansTested": true,
+   "institution": {
+    "en": "Centre for social work",
+    "bs": "Centar za socijalni rad"
+   },
+   "documents": [
+    "ID card",
+    "Proof of the life event (termination, death certificate or medical record)",
+    "Household income statements"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit request soon after the event",
+    "Assessment",
+    "One-off payment"
+   ],
+   "appeal": {
+    "en": "Appeal against the decision (to be verified)",
+    "bs": "Žalba na rješenje (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-MAT",
+   "jur": "BR",
+   "code": "MAT",
+   "domain": "family",
+   "name": {
+    "en": "Maternity allowance for unemployed mothers",
+    "bs": "Naknada za nezaposlene majke"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "birth",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "employedAny",
+      "op": "eq",
+      "v": false
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 100,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": 12,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Centre for social work / child protection office",
+    "bs": "Centar za socijalni rad / služba dječije zaštite"
+   },
+   "documents": [
+    "ID card",
+    "Birth certificate of the child",
+    "Unemployment registration certificate"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit request within the legal deadline after birth",
+    "Written decision",
+    "Monthly payment for a fixed period"
+   ],
+   "appeal": {
+    "en": "Appeal against the decision (to be verified)",
+    "bs": "Žalba na rješenje (provjeriti)"
+   },
+   "conflictsWith": [
+    "BR-SA"
+   ],
+   "conflictNote": {
+    "en": "Synthetic rule: assumed mutually exclusive or counted as income. A lawyer must confirm.",
+    "bs": "Sintetičko pravilo: pretpostavlja se da se isključuju ili računaju kao prihod. Pravnik mora potvrditi."
+   },
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-LEGAL",
+   "jur": "BR",
+   "code": "LEGAL",
+   "domain": "legal",
+   "name": {
+    "en": "Free legal aid",
+    "bs": "Besplatna pravna pomoć"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "legalIssue",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 400
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 400,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": true,
+   "institution": {
+    "en": "Free legal aid office or accredited civil society provider",
+    "bs": "Zavod / ured za besplatnu pravnu pomoć ili ovlaštena organizacija civilnog društva"
+   },
+   "documents": [
+    "ID card",
+    "Household income statements",
+    "Any letters, decisions or court papers about the problem"
+   ],
+   "procedure": [
+    "Contact the free legal aid office",
+    "Short interview about the problem",
+    "Income check",
+    "Decision on legal aid",
+    "Lawyer assigned"
+   ],
+   "appeal": {
+    "en": "Complaint against refusal of legal aid (to be verified)",
+    "bs": "Žalba na odbijanje pravne pomoći (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-ENVINFO",
+   "jur": "BR",
+   "code": "ENVINFO",
+   "domain": "env",
+   "name": {
+    "en": "Right to environmental information",
+    "bs": "Pravo na informacije o okolišu"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "envConcern",
+      "op": "eq",
+      "v": true
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Municipal environment service / cantonal environment ministry",
+    "bs": "Općinska služba za okoliš / kantonalno ministarstvo nadležno za okoliš"
+   },
+   "documents": [
+    "Written request naming the information sought (air or water measurements, permits, monitoring reports)"
+   ],
+   "procedure": [
+    "Write a short request: what you want to know and where",
+    "Submit it to the authority (in person or by post)",
+    "Wait for the reply within the legal deadline",
+    "If refused or no reply, complain"
+   ],
+   "appeal": {
+    "en": "Complaint if the request is refused or ignored (deadline to be verified)",
+    "bs": "Žalba ako je zahtjev odbijen ili bez odgovora (rok provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-ENVPART",
+   "jur": "BR",
+   "code": "ENVPART",
+   "domain": "env",
+   "name": {
+    "en": "Take part in public consultations on mines and permits",
+    "bs": "Učešće u javnim raspravama o rudnicima i dozvolama"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "nearMining",
+      "op": "eq",
+      "v": true
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Cantonal or entity authority issuing the environmental permit",
+    "bs": "Kantonalni ili entitetski organ koji izdaje okolinsku dozvolu"
+   },
+   "documents": [
+    "Name and address",
+    "Written comment or objection about the project"
+   ],
+   "procedure": [
+    "Watch for the public notice of the consultation",
+    "Read the project documents (environmental impact study)",
+    "Attend the public hearing or send written comments by the deadline",
+    "Ask to be informed of the decision"
+   ],
+   "appeal": {
+    "en": "Challenge the permit decision (procedure to be verified)",
+    "bs": "Osporavanje rješenja o dozvoli (postupak provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "BR-ENVREP",
+   "jur": "BR",
+   "code": "ENVREP",
+   "domain": "env",
+   "name": {
+    "en": "Report pollution and request an inspection",
+    "bs": "Prijava zagađenja i zahtjev za inspekciju"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "pollutionHarm",
+      "op": "eq",
+      "v": true
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Cantonal inspection administration (environmental inspector)",
+    "bs": "Kantonalna uprava za inspekcijske poslove (inspektor za okoliš)"
+   },
+   "documents": [
+    "Description of the problem (dust, water, noise, cracks in houses)",
+    "Date, place and photos if available"
+   ],
+   "procedure": [
+    "Record what happened, when and where",
+    "Submit a report to the inspection",
+    "Ask for written information on the inspection result",
+    "If there is damage, ask free legal aid about compensation"
+   ],
+   "appeal": {
+    "en": "Complaint if the inspection does not act (to be verified)",
+    "bs": "Pritužba ako inspekcija ne postupi (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-SA",
+   "jur": "VA",
+   "code": "SA",
+   "domain": "money",
+   "name": {
+    "en": "Cash social assistance",
+    "bs": "Novčana socijalna pomoć"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 230
+     },
+     {
+      "f": "employedAny",
+      "op": "eq",
+      "v": false
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 230,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 160,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": null,
+   "financing": "capped",
+   "meansTested": true,
+   "institution": {
+    "en": "Centre for social work",
+    "bs": "Centar za socijalni rad"
+   },
+   "documents": [
+    "ID card",
+    "Household composition certificate",
+    "Income statements for all members",
+    "Unemployment registration certificate"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit written request to the centre for social work",
+    "Home visit and assessment",
+    "Written decision",
+    "Monthly payment"
+   ],
+   "appeal": {
+    "en": "Appeal to the competent second-instance body (deadline to be verified)",
+    "bs": "Žalba nadležnom drugostepenom organu (rok provjeriti)"
+   },
+   "conflictsWith": [
+    "VA-MAT"
+   ],
+   "conflictNote": {
+    "en": "Synthetic rule: assumed mutually exclusive or counted as income. A lawyer must confirm.",
+    "bs": "Sintetičko pravilo: pretpostavlja se da se isključuju ili računaju kao prihod. Pravnik mora potvrditi."
+   },
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-CA",
+   "jur": "VA",
+   "code": "CA",
+   "domain": "family",
+   "name": {
+    "en": "Child allowance",
+    "bs": "Dječiji dodatak"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "children",
+      "op": "gte",
+      "v": 1
+     },
+     {
+      "f": "pcIncome",
+      "op": "lte",
+      "v": 300
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 300,
+   "thresholdBasis": "per capita",
+   "amount": 40,
+   "amountBasis": "perChild",
+   "countField": null,
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": null,
+   "financing": "capped",
+   "meansTested": true,
+   "institution": {
+    "en": "Centre for social work / child protection office",
+    "bs": "Centar za socijalni rad / služba dječije zaštite"
+   },
+   "documents": [
+    "ID card",
+    "Birth certificates of children",
+    "Household income statements",
+    "School enrolment certificate (children over 15)"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit request",
+    "Income check",
+    "Written decision",
+    "Monthly payment"
+   ],
+   "appeal": {
+    "en": "Appeal against the decision (deadline to be verified)",
+    "bs": "Žalba na rješenje (rok provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-CARE",
+   "jur": "VA",
+   "code": "CARE",
+   "domain": "care",
+   "name": {
+    "en": "Care and assistance allowance",
+    "bs": "Dodatak za njegu i pomoć drugog lica"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "careCount",
+      "op": "gte",
+      "v": 1
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 110,
+   "amountBasis": "perIndividual",
+   "countField": "careCount",
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Centre for social work",
+    "bs": "Centar za socijalni rad"
+   },
+   "documents": [
+    "ID card",
+    "Medical documentation",
+    "Assessment by the disability commission"
+   ],
+   "procedure": [
+    "Collect medical documentation",
+    "Submit request",
+    "Commission assessment",
+    "Written decision",
+    "Monthly payment"
+   ],
+   "appeal": {
+    "en": "Appeal and review of commission findings (to be verified)",
+    "bs": "Žalba i preispitivanje nalaza komisije (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-HEAT",
+   "jur": "VA",
+   "code": "HEAT",
+   "domain": "money",
+   "name": {
+    "en": "Heating and energy support",
+    "bs": "Pomoć za ogrjev i energiju"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 380
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 380,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 150,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "one-off",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "capped",
+   "meansTested": true,
+   "institution": {
+    "en": "City or municipal social services",
+    "bs": "Gradska ili općinska služba socijalne zaštite"
+   },
+   "documents": [
+    "ID card",
+    "Household income statements",
+    "Recent utility bill"
+   ],
+   "procedure": [
+    "Watch for the annual public call",
+    "Submit application within the call deadline",
+    "Ranking list",
+    "One-off payment"
+   ],
+   "appeal": {
+    "en": "Objection to the ranking list (to be verified)",
+    "bs": "Prigovor na rang-listu (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-HI",
+   "jur": "VA",
+   "code": "HI",
+   "domain": "health",
+   "name": {
+    "en": "Health insurance coverage",
+    "bs": "Zdravstveno osiguranje"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "healthInsured",
+      "op": "eq",
+      "v": false
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Employment service / health insurance fund",
+    "bs": "Služba za zapošljavanje / fond zdravstvenog osiguranja"
+   },
+   "documents": [
+    "ID card",
+    "Unemployment registration or social protection decision"
+   ],
+   "procedure": [
+    "Register with the employment service or centre for social work",
+    "Request insurance registration",
+    "Health card issued"
+   ],
+   "appeal": {
+    "en": "Complaint to the insurance fund (to be verified)",
+    "bs": "Prigovor fondu zdravstvenog osiguranja (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-EMG",
+   "jur": "VA",
+   "code": "EMG",
+   "domain": "money",
+   "name": {
+    "en": "One-off emergency assistance",
+    "bs": "Jednokratna novčana pomoć"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 320
+     }
+    ],
+    "any": [
+     {
+      "f": "jobLoss",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "death",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "illness",
+      "op": "eq",
+      "v": true
+     }
+    ]
+   },
+   "incomeThreshold": 320,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 250,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "one-off",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "capped",
+   "meansTested": true,
+   "institution": {
+    "en": "Centre for social work",
+    "bs": "Centar za socijalni rad"
+   },
+   "documents": [
+    "ID card",
+    "Proof of the life event (termination, death certificate or medical record)",
+    "Household income statements"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit request soon after the event",
+    "Assessment",
+    "One-off payment"
+   ],
+   "appeal": {
+    "en": "Appeal against the decision (to be verified)",
+    "bs": "Žalba na rješenje (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-MAT",
+   "jur": "VA",
+   "code": "MAT",
+   "domain": "family",
+   "name": {
+    "en": "Maternity allowance for unemployed mothers",
+    "bs": "Naknada za nezaposlene majke"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "birth",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "employedAny",
+      "op": "eq",
+      "v": false
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 90,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "monthly",
+   "recurring": true,
+   "durationMonths": 12,
+   "financing": "capped",
+   "meansTested": false,
+   "institution": {
+    "en": "Centre for social work / child protection office",
+    "bs": "Centar za socijalni rad / služba dječije zaštite"
+   },
+   "documents": [
+    "ID card",
+    "Birth certificate of the child",
+    "Unemployment registration certificate"
+   ],
+   "procedure": [
+    "Collect documents",
+    "Submit request within the legal deadline after birth",
+    "Written decision",
+    "Monthly payment for a fixed period"
+   ],
+   "appeal": {
+    "en": "Appeal against the decision (to be verified)",
+    "bs": "Žalba na rješenje (provjeriti)"
+   },
+   "conflictsWith": [
+    "VA-SA"
+   ],
+   "conflictNote": {
+    "en": "Synthetic rule: assumed mutually exclusive or counted as income. A lawyer must confirm.",
+    "bs": "Sintetičko pravilo: pretpostavlja se da se isključuju ili računaju kao prihod. Pravnik mora potvrditi."
+   },
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-LEGAL",
+   "jur": "VA",
+   "code": "LEGAL",
+   "domain": "legal",
+   "name": {
+    "en": "Free legal aid",
+    "bs": "Besplatna pravna pomoć"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "legalIssue",
+      "op": "eq",
+      "v": true
+     },
+     {
+      "f": "eqIncome",
+      "op": "lte",
+      "v": 380
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": 380,
+   "thresholdBasis": "per equivalent adult",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": true,
+   "institution": {
+    "en": "Free legal aid office or accredited civil society provider",
+    "bs": "Zavod / ured za besplatnu pravnu pomoć ili ovlaštena organizacija civilnog društva"
+   },
+   "documents": [
+    "ID card",
+    "Household income statements",
+    "Any letters, decisions or court papers about the problem"
+   ],
+   "procedure": [
+    "Contact the free legal aid office",
+    "Short interview about the problem",
+    "Income check",
+    "Decision on legal aid",
+    "Lawyer assigned"
+   ],
+   "appeal": {
+    "en": "Complaint against refusal of legal aid (to be verified)",
+    "bs": "Žalba na odbijanje pravne pomoći (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-ENVINFO",
+   "jur": "VA",
+   "code": "ENVINFO",
+   "domain": "env",
+   "name": {
+    "en": "Right to environmental information",
+    "bs": "Pravo na informacije o okolišu"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "envConcern",
+      "op": "eq",
+      "v": true
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Municipal environment service / cantonal environment ministry",
+    "bs": "Općinska služba za okoliš / kantonalno ministarstvo nadležno za okoliš"
+   },
+   "documents": [
+    "Written request naming the information sought (air or water measurements, permits, monitoring reports)"
+   ],
+   "procedure": [
+    "Write a short request: what you want to know and where",
+    "Submit it to the authority (in person or by post)",
+    "Wait for the reply within the legal deadline",
+    "If refused or no reply, complain"
+   ],
+   "appeal": {
+    "en": "Complaint if the request is refused or ignored (deadline to be verified)",
+    "bs": "Žalba ako je zahtjev odbijen ili bez odgovora (rok provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-ENVPART",
+   "jur": "VA",
+   "code": "ENVPART",
+   "domain": "env",
+   "name": {
+    "en": "Take part in public consultations on mines and permits",
+    "bs": "Učešće u javnim raspravama o rudnicima i dozvolama"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "nearMining",
+      "op": "eq",
+      "v": true
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Cantonal or entity authority issuing the environmental permit",
+    "bs": "Kantonalni ili entitetski organ koji izdaje okolinsku dozvolu"
+   },
+   "documents": [
+    "Name and address",
+    "Written comment or objection about the project"
+   ],
+   "procedure": [
+    "Watch for the public notice of the consultation",
+    "Read the project documents (environmental impact study)",
+    "Attend the public hearing or send written comments by the deadline",
+    "Ask to be informed of the decision"
+   ],
+   "appeal": {
+    "en": "Challenge the permit decision (procedure to be verified)",
+    "bs": "Osporavanje rješenja o dozvoli (postupak provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  },
+  {
+   "id": "VA-ENVREP",
+   "jur": "VA",
+   "code": "ENVREP",
+   "domain": "env",
+   "name": {
+    "en": "Report pollution and request an inspection",
+    "bs": "Prijava zagađenja i zahtjev za inspekciju"
+   },
+   "legalBasis": {
+    "en": "Synthetic demonstration record. Legal basis not yet mapped or verified.",
+    "bs": "Sintetički demonstracijski zapis. Pravni osnov još nije mapiran ni provjeren."
+   },
+   "rules": {
+    "all": [
+     {
+      "f": "pollutionHarm",
+      "op": "eq",
+      "v": true
+     }
+    ],
+    "any": []
+   },
+   "incomeThreshold": null,
+   "thresholdBasis": "none",
+   "amount": 0,
+   "amountBasis": "household",
+   "countField": null,
+   "frequency": "non-cash",
+   "recurring": false,
+   "durationMonths": null,
+   "financing": "guaranteed",
+   "meansTested": false,
+   "institution": {
+    "en": "Cantonal inspection administration (environmental inspector)",
+    "bs": "Kantonalna uprava za inspekcijske poslove (inspektor za okoliš)"
+   },
+   "documents": [
+    "Description of the problem (dust, water, noise, cracks in houses)",
+    "Date, place and photos if available"
+   ],
+   "procedure": [
+    "Record what happened, when and where",
+    "Submit a report to the inspection",
+    "Ask for written information on the inspection result",
+    "If there is damage, ask free legal aid about compensation"
+   ],
+   "appeal": {
+    "en": "Complaint if the inspection does not act (to be verified)",
+    "bs": "Pritužba ako inspekcija ne postupi (provjeriti)"
+   },
+   "conflictsWith": [],
+   "conflictNote": null,
+   "effectiveFrom": "2026-01-01",
+   "effectiveTo": null,
+   "status": "synthetic",
+   "legalSource": "",
+   "article": "",
+   "verifiedDate": "",
+   "reviewer": "",
+   "statusLog": []
+  }
+ ]
+}

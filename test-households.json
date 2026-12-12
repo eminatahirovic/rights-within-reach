@@ -1,0 +1,888 @@
+{
+ "note": "Expected results are hand-written specifications.",
+ "screening": [
+  {
+   "id": "T01",
+   "cat": "positive",
+   "desc": "Two parents, two children, no work, low income",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 600,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-HEAT"
+    ]
+   }
+  },
+  {
+   "id": "T02",
+   "cat": "positive",
+   "desc": "Older person living alone, uninsured",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 200,
+    "employedAny": false,
+    "elderly": true,
+    "healthInsured": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-HEAT",
+     "BR-HI",
+     "BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T03",
+   "cat": "positive",
+   "desc": "Working family, one member needs care",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 1500,
+    "employedAny": true,
+    "disabled": true,
+    "careCount": 1,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CARE"
+    ],
+    "amounts": {
+     "BR-CARE": 120
+    }
+   }
+  },
+  {
+   "id": "T04",
+   "cat": "existing",
+   "desc": "New baby and job loss; already receives child allowance",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 400,
+    "employedAny": false,
+    "events": {
+     "birth": true,
+     "jobLoss": true
+    },
+    "receiving": [
+     "BR-CA"
+    ]
+   },
+   "expect": {
+    "eligible": [
+     "BR-EMG",
+     "BR-HEAT",
+     "BR-MAT",
+     "BR-SA"
+    ],
+    "conflicts": [
+     "BR-MAT|BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T05",
+   "cat": "negative",
+   "desc": "Single earner above all thresholds",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 2000,
+    "employedAny": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": []
+   }
+  },
+  {
+   "id": "T06",
+   "cat": "composition",
+   "desc": "Single parent after separation (separation is not an emergency trigger)",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 2,
+    "income": 450,
+    "employedAny": false,
+    "events": {
+     "separation": true
+    },
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-CA",
+     "VA-HEAT"
+    ],
+    "amounts": {
+     "VA-CA": 80
+    }
+   }
+  },
+  {
+   "id": "T07",
+   "cat": "positive",
+   "desc": "Couple, serious illness, uninsured, care needs",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 300,
+    "employedAny": false,
+    "careCount": 1,
+    "healthInsured": false,
+    "events": {
+     "illness": true
+    },
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-CARE",
+     "VA-EMG",
+     "VA-HEAT",
+     "VA-HI",
+     "VA-SA"
+    ]
+   }
+  },
+  {
+   "id": "T08",
+   "cat": "composition",
+   "desc": "Working family with three children (per-child amount)",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 3,
+    "income": 900,
+    "employedAny": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-CA",
+     "VA-HEAT"
+    ],
+    "amounts": {
+     "VA-CA": 120
+    }
+   }
+  },
+  {
+   "id": "T09",
+   "cat": "negative",
+   "desc": "Young person leaving care (no specific entitlement in the synthetic set)",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 350,
+    "employedAny": false,
+    "healthInsured": false,
+    "events": {
+     "leavingCare": true
+    },
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-HEAT",
+     "VA-HI"
+    ]
+   }
+  },
+  {
+   "id": "T10",
+   "cat": "existing",
+   "desc": "New baby; already receives assistance and child allowance",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 1,
+    "income": 380,
+    "employedAny": false,
+    "events": {
+     "birth": true
+    },
+    "receiving": [
+     "VA-SA",
+     "VA-CA"
+    ]
+   },
+   "expect": {
+    "eligible": [
+     "VA-HEAT",
+     "VA-MAT"
+    ],
+    "conflicts": [
+     "VA-MAT|VA-SA"
+    ]
+   }
+  },
+  {
+   "id": "T11",
+   "cat": "positive",
+   "desc": "Family of four after job loss, just above the assistance limit",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 550,
+    "employedAny": false,
+    "events": {
+     "jobLoss": true
+    },
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-EMG",
+     "BR-HEAT"
+    ],
+    "amounts": {
+     "BR-CA": 100
+    }
+   }
+  },
+  {
+   "id": "T12",
+   "cat": "negative",
+   "desc": "Widowed pensioner above thresholds",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 450,
+    "employedAny": false,
+    "elderly": true,
+    "events": {
+     "death": true
+    },
+    "receiving": []
+   },
+   "expect": {
+    "eligible": []
+   }
+  },
+  {
+   "id": "T13",
+   "cat": "positive",
+   "desc": "Working couple, one member needs care",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 0,
+    "income": 700,
+    "employedAny": true,
+    "careCount": 1,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CARE"
+    ]
+   }
+  },
+  {
+   "id": "T14",
+   "cat": "composition",
+   "desc": "Three adults and one child, uninsured",
+   "hh": {
+    "jur": "BR",
+    "adults": 3,
+    "children": 1,
+    "income": 800,
+    "employedAny": false,
+    "healthInsured": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-HEAT",
+     "BR-HI"
+    ]
+   }
+  },
+  {
+   "id": "T15",
+   "cat": "existing",
+   "desc": "Single mother with newborn; already gets heating support",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 1,
+    "income": 250,
+    "employedAny": false,
+    "events": {
+     "birth": true
+    },
+    "receiving": [
+     "BR-HEAT"
+    ]
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-MAT",
+     "BR-SA"
+    ],
+    "conflicts": [
+     "BR-MAT|BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T16",
+   "cat": "boundary",
+   "desc": "Income exactly at the assistance threshold (250)",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 250,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-HEAT",
+     "BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T17",
+   "cat": "missing",
+   "desc": "Income not known",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": null,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [],
+    "uncertain": [
+     "BR-HEAT",
+     "BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T18",
+   "cat": "missing",
+   "desc": "Employment status not known",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 150,
+    "employedAny": null,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-HEAT"
+    ],
+    "uncertain": [
+     "VA-SA"
+    ]
+   }
+  },
+  {
+   "id": "T19",
+   "cat": "missing",
+   "desc": "Health insurance status not known",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 2000,
+    "employedAny": true,
+    "healthInsured": null,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [],
+    "uncertain": [
+     "BR-HI"
+    ]
+   }
+  },
+  {
+   "id": "T20",
+   "cat": "invalid",
+   "desc": "Negative income is rejected",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": -100,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "errors": [
+     "income"
+    ]
+   }
+  },
+  {
+   "id": "T21",
+   "cat": "invalid",
+   "desc": "Zero adults is rejected",
+   "hh": {
+    "jur": "VA",
+    "adults": 0,
+    "children": 1,
+    "income": 300,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "errors": [
+     "adults"
+    ]
+   }
+  },
+  {
+   "id": "T22",
+   "cat": "invalid",
+   "desc": "Unknown municipality code is rejected",
+   "hh": {
+    "jur": "XX",
+    "adults": 1,
+    "children": 0,
+    "income": 300,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "errors": [
+     "jur"
+    ]
+   }
+  },
+  {
+   "id": "T23",
+   "cat": "conflict",
+   "desc": "Eligible for two mutually exclusive benefits",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 1,
+    "income": 300,
+    "employedAny": false,
+    "events": {
+     "birth": true
+    },
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-HEAT",
+     "BR-MAT",
+     "BR-SA"
+    ],
+    "conflicts": [
+     "BR-MAT|BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T24",
+   "cat": "conflict",
+   "desc": "New benefit conflicts with one already received",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 1,
+    "income": 200,
+    "employedAny": false,
+    "events": {},
+    "receiving": [
+     "BR-MAT"
+    ]
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-HEAT",
+     "BR-SA"
+    ],
+    "conflicts": [
+     "BR-MAT|BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T25",
+   "cat": "boundary",
+   "desc": "Income one mark above the assistance threshold (251)",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 251,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-HEAT"
+    ]
+   }
+  },
+  {
+   "id": "T26",
+   "cat": "boundary",
+   "desc": "Per capita income exactly at the child allowance threshold (300)",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 1,
+    "income": 600,
+    "employedAny": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-CA"
+    ],
+    "amounts": {
+     "VA-CA": 40
+    }
+   }
+  },
+  {
+   "id": "T27",
+   "cat": "boundary",
+   "desc": "Equivalised income exactly at the heating threshold (400)",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 400,
+    "employedAny": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-HEAT"
+    ]
+   }
+  },
+  {
+   "id": "T28",
+   "cat": "jurisdiction",
+   "desc": "Same household in Vareš (assistance limit 230)",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 2,
+    "income": 500,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-CA",
+     "VA-HEAT"
+    ]
+   }
+  },
+  {
+   "id": "T29",
+   "cat": "jurisdiction",
+   "desc": "Same household in Breza (assistance limit 250)",
+   "hh": {
+    "jur": "BR",
+    "adults": 2,
+    "children": 2,
+    "income": 500,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-HEAT",
+     "BR-SA"
+    ]
+   }
+  },
+  {
+   "id": "T30",
+   "cat": "composition",
+   "desc": "Two members need care (per-individual amount)",
+   "hh": {
+    "jur": "BR",
+    "adults": 3,
+    "children": 0,
+    "income": 1500,
+    "employedAny": true,
+    "careCount": 2,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CARE"
+    ],
+    "amounts": {
+     "BR-CARE": 240
+    }
+   }
+  },
+  {
+   "id": "T31",
+   "cat": "composition",
+   "desc": "Large household: four adults, five children",
+   "hh": {
+    "jur": "BR",
+    "adults": 4,
+    "children": 5,
+    "income": 1400,
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-CA",
+     "BR-HEAT"
+    ],
+    "amounts": {
+     "BR-CA": 250
+    }
+   }
+  },
+  {
+   "id": "T32",
+   "cat": "dates",
+   "desc": "Screening date before the rules took effect",
+   "date": "2025-06-01",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 200,
+    "employedAny": false,
+    "healthInsured": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [],
+    "notInForce": 11
+   }
+  },
+  {
+   "id": "T33",
+   "cat": "invalid",
+   "desc": "Income entered as text is rejected",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": "abc",
+    "employedAny": false,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "errors": [
+     "income"
+    ]
+   }
+  },
+  {
+   "id": "T34",
+   "cat": "missing",
+   "desc": "Number of members needing care not known",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 1600,
+    "employedAny": true,
+    "careCount": null,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [],
+    "uncertain": [
+     "VA-CARE"
+    ]
+   }
+  },
+  {
+   "id": "T35",
+   "cat": "environment",
+   "desc": "Household next to a mine, worried and already harmed by pollution",
+   "hh": {
+    "jur": "VA",
+    "adults": 2,
+    "children": 0,
+    "income": 1200,
+    "employedAny": true,
+    "envConcern": true,
+    "nearMining": true,
+    "pollutionHarm": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "VA-ENVINFO",
+     "VA-ENVPART",
+     "VA-ENVREP"
+    ]
+   }
+  },
+  {
+   "id": "T36",
+   "cat": "environment",
+   "desc": "Worried about pollution only",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 2000,
+    "employedAny": true,
+    "envConcern": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-ENVINFO"
+    ]
+   }
+  },
+  {
+   "id": "T37",
+   "cat": "legal",
+   "desc": "Low-income person with a legal problem gets free legal aid",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": 300,
+    "employedAny": false,
+    "legalIssue": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [
+     "BR-HEAT",
+     "BR-LEGAL"
+    ]
+   }
+  },
+  {
+   "id": "T38",
+   "cat": "boundary",
+   "desc": "Legal aid: income one mark above the Vareš limit (381)",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 381,
+    "employedAny": true,
+    "legalIssue": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": []
+   }
+  },
+  {
+   "id": "T39",
+   "cat": "missing",
+   "desc": "Not known whether the household lives near a mine",
+   "hh": {
+    "jur": "VA",
+    "adults": 1,
+    "children": 0,
+    "income": 2000,
+    "employedAny": true,
+    "nearMining": null,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [],
+    "uncertain": [
+     "VA-ENVPART"
+    ]
+   }
+  },
+  {
+   "id": "T40",
+   "cat": "missing",
+   "desc": "Legal problem but income not known",
+   "hh": {
+    "jur": "BR",
+    "adults": 1,
+    "children": 0,
+    "income": null,
+    "employedAny": true,
+    "legalIssue": true,
+    "events": {},
+    "receiving": []
+   },
+   "expect": {
+    "eligible": [],
+    "uncertain": [
+     "BR-HEAT",
+     "BR-LEGAL"
+    ]
+   }
+  }
+ ]
+}

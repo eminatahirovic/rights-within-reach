@@ -1,0 +1,36 @@
+{
+ "budgetUSD": 25000,
+ "fx": 1.8,
+ "plannedScreened": 300,
+ "scale": "oecdm",
+ "povertyLines": [
+  {
+   "id": "hbs",
+   "label": "HBS 2021/22 relative line (60% of median equivalised consumption)",
+   "value": 526.51
+  },
+  {
+   "id": "custom",
+   "label": "Custom threshold",
+   "value": 400
+  }
+ ],
+ "povertyLineId": "hbs",
+ "scenarios": [
+  {
+   "id": "conservative",
+   "successful": 60,
+   "annualBAM": 1000
+  },
+  {
+   "id": "base",
+   "successful": 90,
+   "annualBAM": 1500
+  },
+  {
+   "id": "high",
+   "successful": 108,
+   "annualBAM": 2000
+  }
+ ]
+}
